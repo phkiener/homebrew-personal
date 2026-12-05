@@ -1,6 +1,6 @@
 cask "llama-app" do
-    version "0.49.0"
-    sha256 "3eb81f3338c025c0a6035df52c9980101fbbfe99e76bd3cecdccfeeae6c671f5"
+    version "0.51.1"
+    sha256 "d912d5386ecc9616b564473731088e663e93a8e845217427e91ad3ce84538e98"
 
     url "https://github.com/phkiener/Llama-macOS/releases/download/#{version}/Llama-#{version}.dmg"
 
